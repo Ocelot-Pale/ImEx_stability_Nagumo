@@ -59,3 +59,6 @@ class context_nagumo() :
         grid_vpS_lapalcien, grid_vpS_React =  np.meshgrid(z_L,z_R)
         if grid : return grid_vpS_React,grid_vpS_lapalcien
         else : return z_R , z_L 
+import os
+
+os.makedirs("graph", exist_ok=True)
